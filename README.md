@@ -186,6 +186,9 @@ AI 코칭 대화에서 사용자가 확정한 챌린지 중, 기간 내 목표�
 ## ERD
 ![ERD](./docs/images/erd.png)
 
+## 시스템 아키텍처
+![system-architecture](./docs/images/architecture.png)
+
 ## 6. 팀
 
 | 역할 | 이름 | 담당 업무                                                                      |
